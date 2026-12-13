@@ -1,0 +1,18 @@
+{
+  "_comment": "Names that differ between companies. Copy this file, edit it and pass it with --profile. Run 'inspect' to see the layer names in a file.",
+  "layers": {
+    "TOPOVERLAY":    ["Symbol-A"],
+    "BOTTOMOVERLAY": ["Symbol-B"],
+    "TOPSOLDER":     ["Resist-A"],
+    "BOTTOMSOLDER":  ["Resist-B"],
+    "TOPPASTE":      ["MetalMask-A"],
+    "BOTTOMPASTE":   ["MetalMask-B"],
+    "MECHANICAL13":  ["CompArea-A"],
+    "MECHANICAL14":  ["CompArea-B"],
+    "outline":       ["LP-Kontur", "Board_Outline", "BOARD"],
+    "cutout":        ["COMP_MILLING_NP"]
+  },
+  "required_layers": ["outline", "TOPSOLDER", "BOTTOMSOLDER", "TOPPASTE", "BOTTOMPASTE", "TOPOVERLAY", "BOTTOMOVERLAY"],
+  "pin_aliases": {"CAT": "K", "AN": "A", "A": "1", "B": "2"},
+  "ignore_nets": ["TempNet", "SubnetMgr"]
+}

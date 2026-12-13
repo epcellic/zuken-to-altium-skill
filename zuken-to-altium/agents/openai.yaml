@@ -1,0 +1,4 @@
+interface:
+  display_name: "Zuken to Altium"
+  short_description: "Convert Zuken PCB files to Altium Designer"
+  default_prompt: "Use $zuken-to-altium to convert this Zuken .pcb board to an Altium PcbDoc."

@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# The Altium writer splits this template on literal CRLF bytes.
+zuken-to-altium/assets/altium_template.txt -text

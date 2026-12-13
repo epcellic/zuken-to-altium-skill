@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+
+# Keep local board designs, conversion output and reports out of Git.
+*.[pP][cC][bB]
+*.[pP][cC][bB][dD][oO][cC]
+report.json
+*.skill
+*.zip
